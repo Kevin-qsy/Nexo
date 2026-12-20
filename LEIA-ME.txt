@@ -1,0 +1,23 @@
+Nexo · Mesa de RPG
+Edição local
+
+Extraia todo o ZIP para uma pasta. Com Python 3.8 ou mais recente instalado, abra um terminal nessa pasta e execute o comando do seu sistema.
+
+Windows     py -3 iniciar.py
+macOS       python3 iniciar.py
+Linux       python3 iniciar.py
+
+O navegador abrirá em http://127.0.0.1:8765/. Mantenha o terminal aberto durante a sessão. Para fechar, pressione Ctrl+C no terminal. Use o mesmo endereço e perfil de navegador para encontrar suas campanhas na próxima vez. Todos os recursos necessários à aplicação estão na pasta app, inclusive a leitura de PDFs e o reconhecimento de texto em imagens. A edição local funciona sem internet e sem conta.
+
+Primeiros passos
+• Em Campanha, clique no nome atual e escolha Nova campanha. Vale dos Tornados é um exemplo removível.
+• Em Notas, crie uma pasta ou uma nota. Digite [[ para vincular outra nota e / para inserir mapas, fichas e encontros.
+• Em Mapas, escolha Criar mapa, dê um nome e selecione um símbolo na biblioteca. Clique na grade para posicioná-lo. Arraste o símbolo para mover ou ajuste seu tamanho, rotação, camada e vínculos em Propriedades.
+• Para traçar uma estrada, escolha Desenhar caminho, selecione o estilo e arraste sobre o mapa. Use Desfazer e Refazer para rever as alterações. A ferramenta Mover câmera navega pelo mapa e a roda do mouse controla o zoom.
+• No menu da pasta, Alterar ícone abre o seletor de emojis. Nas notas, Modo de foco amplia a escrita. Esc fecha um menu, uma janela, um painel temporário ou a aba, nessa ordem.
+• Na biblioteca de Adversários, escolha Importar fichas. Revise cada ficha antes de salvá-la. O interpretador lê português e inglês. O OCR incluído usa um modelo de inglês, por isso confira acentos e valores em material digitalizado.
+• Em Jogadores, configure PV, PS e armadura. Em Combates, prepare um encontro e escolha quantas instâncias de cada adversário deseja.
+• Para experimentar a integração, abra Experimento de Teseu na campanha de exemplo e use Iniciar combate no bloco Câmara de Avaliação.
+
+Cópias e transferência
+As campanhas ficam no armazenamento do navegador. Em Configurações e backup, use Criar backup ZIP para guardar uma cópia independente. Para transferir os dados entre esta edição e a publicada ou entre computadores, restaure esse ZIP no destino. A restauração completa substitui o conteúdo atual do destino após confirmação. Para acrescentar somente uma campanha, use as opções Exportar e Importar da seção Campanha.
